@@ -60,9 +60,9 @@ A curated list of awesome Indie Maker
 * [BetaList ](https://betalist.com/) - Provides an overview of upcoming internet startups. Discover and get early access to the future.
 
 ## Build
-- [Cockpit](https://github.com/Yvsleyen00941/Cockpit) - Native macOS menu bar productivity HUD with calendar, timer, and notes.
+- [Cockpit](https://yorben.me/cockpit/) - Free daily dashboard for Mac and Windows: your calendar, Notion tasks, the mail that needs a reply and what's playing in one window, around a 24-hour day dial.
 - [Tape](https://github.com/Yvsleyen00941/Tape) - Native macOS stock ticker living in the unused corner space beside the Dock.
-- [Rime](https://github.com/Yvsleyen00941/Rime) - Distraction-free native markdown editor and reader for macOS.
+- [Rime](https://github.com/Yvsleyen00941/Rime) - Distraction-free PDF reader for studying: everything around the page freezes over into frosted ice, and your highlights and notes are saved as standard PDF annotations.
 
 🛠 *Build your idea with the tools you already know*
 
