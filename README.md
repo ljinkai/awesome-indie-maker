@@ -107,6 +107,7 @@ A curated list of awesome Indie Maker
 * [Social media share images](https://levels.io/phantomjs-social-media-share-pictures/) - How to add shareable pictures to your website with some PhantomJS magic
 * [Discourse](https://www.discourse.org/) - Modern forum software for your community.
 * [Slack](https://slack.com/) - It's where the people you need, the information you share, and the tools you use come together to get things done.
+* [Complaint Radar](https://mytab0r.github.io/complaint-radar/) - Free teardowns of 1-2 star App Store reviews by niche (2,155 reviews, 23 apps, 28 pain themes) to find what makes users churn. Free HTML+PDF samples; full ranked report $29 per niche.
 
 
 ## Monetize
