@@ -126,3 +126,4 @@ A curated list of awesome Indie Maker
 * [Cronitor](https://cronitor.io/) - Cron monitoring and uptime healthchecks for your websites, services and APIs.
 * [Upwork](https://www.upwork.com/) - Hire Freelancers. Make things happen.
 * [Uptime Robot](https://uptimerobot.com/) - Downtime Happens. Get Notified! 50 Monitors, Checked Every 5 Minutes, Totally Free!
+* [WareRushAI](https://warerushai.com/) - End-to-end European e-commerce automation: real-time multi-channel stock sync, 60+ courier bulk label generation, automated EU/CEE VIES invoicing, and AI-driven Buy-Box repricing with 0% GMV commission markup.
