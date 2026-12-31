@@ -97,6 +97,7 @@ A curated list of awesome Indie Maker
 * [Reddit](https://www.reddit.com/) - The front page of the internet
 * [submit.co](https://submit.co/) - Where to get press coverage for your startup
 * [Awesome Indie](https://awesomeindie.com/) - Explore projects made by indie makers
+* [Altworthy](https://altworthy.com/) - Compare alternatives to Big Tech apps by ownership, price and license, or submit your own software for free.
 
 ## Grow
 
