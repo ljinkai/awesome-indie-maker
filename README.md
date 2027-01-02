@@ -88,6 +88,7 @@ A curated list of awesome Indie Maker
 🚀 *Big step, hello world*
 
 * [MailChimp](https://mailchimp.com/) - Email marketing, ads, landing pages, and CRM tools to grow your business on your terms.
+* [WhiteLabelSaaS](https://whitelabelsaas.io) - Curated directory of 90+ white-label SaaS platforms for digital agencies with wholesale pricing and a free reseller margin calculator.
 * [Google Analytics](https://analytics.google.com/analytics/web/) - Give you the tools you need to better understand your customers.
 * [Mixpanel](https://mixpanel.com/) - Product and User Behavioral Analytics for Mobile, Web, & More
 * [Amplitude](https://amplitude.com/) - Product Analytics for Web and Mobile
