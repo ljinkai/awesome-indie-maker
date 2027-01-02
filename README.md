@@ -97,6 +97,7 @@ A curated list of awesome Indie Maker
 * [Reddit](https://www.reddit.com/) - The front page of the internet
 * [submit.co](https://submit.co/) - Where to get press coverage for your startup
 * [Awesome Indie](https://awesomeindie.com/) - Explore projects made by indie makers
+* [SponsorRadar](https://www.sponsorradar.io) - Podcast and newsletter sponsorship directory for finding verified show sponsors, CPM benchmarks, and 0%-commission direct placements
 
 ## Grow
 
